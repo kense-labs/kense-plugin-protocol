@@ -1,0 +1,5 @@
+build/
+.k/
+*.o
+*.a
+.DS_Store

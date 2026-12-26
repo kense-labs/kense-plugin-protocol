@@ -1,0 +1,18 @@
+package {
+    name = "kense_plugin_protocol"
+    version = "0.1.0"
+    license = "MIT"
+    description = "Zero-I/O Kense Unified Plugin Protocol (manifest, card envelope, trade recipe, trigger parser, deep-link codec) shared by KChat and KStudio."
+    edition = "2026"
+}
+
+toolchain { version = ">=0.8.3" }
+
+dependencies {
+    ktrade_core = { git = "kense-labs/ktrade-core" ref = "main" }
+}
+
+dev_dependencies {}
+
+build { entry = "kense_plugin_protocol.k" output = "build" }
+test { directory = "tests" }

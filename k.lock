@@ -1,0 +1,5 @@
+KLOCK	1
+project	kense_plugin_protocol	.	0.1.0	241d542579b06ac84dbb36d2b93f6c296c73ac39a39fe40cfac192de96196d67
+git	ktrade_core	https://github.com/kense-labs/ktrade-core	0.1.0	a930aa327b24a255ff6ac831e615f4d6d2ca20dc	b8f58e376e31fee632c5bfe725fc34f6d7db900e6f3bcf4d1ab2902a470c45c0	main
+edge	0	1	run	main
+checksum	bccc1da49aea4b25be10b1f6911fa3ec22f75410555946ed00d746237edf97e5
